@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <header>
+        <h1>Weather Dashboard</h1>
+    </header>
+    <div class="container">
+        <form class="search-section">
+            <label for="city">Enter a City Name</label>
+            <input type="text" id="city" placeholder="E.g., New York, London, Tunis">
+            <button type="submit" id="submit-btn">Search</button>
+            <div class="separator"><span>or</span></div>
+            <button type="button" id="location-btn">Use Current Location</button>
+        </form>
+        <div class="weather-section">
+            <div class="live-info" id="live-details">
+                <h2 id="city-name"></h2>
+                <img src="" alt="">
+                <p id="temp"></p>
+                <p id="humidity"></p>
+                <p id="wind-speed"></p>
+            </div>
+            <p>4-Day Forecast</p>
+            <div class="forecast-info">
+                <div class="forecast-div" id="day-1">
+                    <h3 class="weekday"></h3>
+                    <img src="" alt="">
+                    <p class="min-max-temp"></p>
+                    <p class="desc"></p>
+                </div>
+                <div class="forecast-div" id="day-2">
+                    <h3 class="weekday"></h3>
+                    <img src="" alt="">
+                    <p class="min-max-temp"></p>
+                    <p class="desc"></p>
+                </div>
+                <div class="forecast-div" id="day-3">
+                    <h3 class="weekday"></h3>
+                    <img src="" alt="">
+                    <p class="min-max-temp"></p>
+                    <p class="desc"></p>
+                </div>
+                <div class="forecast-div" id="day-4">
+                    <h3 class="weekday"></h3>
+                    <img src="" alt="">
+                    <p class="min-max-temp"></p>
+                    <p class="desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
